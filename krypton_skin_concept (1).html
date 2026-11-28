@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="KRYPTON SKIN CONCEPT — fanowski projekt skina w klimacie Fortnite.">
+  <meta name="theme-color" content="#08050d">
+  <title>KRYPTON SKIN CONCEPT</title>
+  <style>
+    :root { color-scheme: dark; --purple:#b52cff; --violet:#7620c9; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; color:#f7f2ff;
+      background: radial-gradient(ellipse at 50% 20%, #241035 0, #0b0710 42%, #030303 78%);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .wrap { width:min(100% - 32px, 980px); margin:auto; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:24px 0; }
+    .brand { font-weight:900; letter-spacing:.22em; font-size:14px; }
+    .tag { color:#cda8ff; border:1px solid #63308c; padding:8px 12px; border-radius:999px; font-size:11px; letter-spacing:.12em; }
+    main { min-height:72vh; display:grid; grid-template-columns:1.05fr .95fr; align-items:center; gap:36px; padding:35px 0 70px; }
+    .eyebrow { color:#c17bff; letter-spacing:.25em; font-size:12px; font-weight:bold; }
+    h1 { font-size:clamp(54px, 10vw, 112px); line-height:.86; margin:18px 0; letter-spacing:-.07em; }
+    h1 span { color:var(--purple); text-shadow:0 0 28px #a000ff77; }
+    .desc { max-width:440px; color:#c7bdce; line-height:1.7; font-size:16px; }
+    .pill { display:inline-block; margin-top:18px; padding:13px 20px; color:white; text-decoration:none; background:linear-gradient(100deg,#7418bd,#bd29ff); border-radius:8px; font-weight:bold; box-shadow:0 0 28px #8e18d744; }
+    .avatar {
+      width:min(100%,390px); aspect-ratio:1; margin:auto; border-radius:28px;
+      background:#000; display:grid; place-items:center; position:relative; overflow:hidden;
+      border:1px solid #4d2366; box-shadow:0 0 65px #8c18c633, inset 0 0 45px #260b38;
+    }
+    .eyes { display:flex; gap:38px; align-items:center; transform:translateY(-2px); }
+    .x { width:104px; height:104px; position:relative; filter:drop-shadow(0 0 12px #a000ff); }
+    .x:before,.x:after { content:""; position:absolute; left:45px; top:-3px; width:15px; height:110px; border-radius:2px; background:#bd16ff; }
+    .x:before { transform:rotate(45deg); } .x:after { transform:rotate(-45deg); }
+    .avatar:after { content:""; position:absolute; inset:0; background:radial-gradient(ellipse at center,transparent 30%,#000 82%); pointer-events:none; }
+    section { border-top:1px solid #2c2035; padding:32px 0 55px; }
+    h2 { font-size:22px; margin:0 0 12px; }
+    .note { color:#9d91a5; font-size:13px; line-height:1.6; }
+    footer { border-top:1px solid #211827; padding:22px 0 30px; color:#786d80; font-size:12px; }
+    @media(max-width:700px) { main { grid-template-columns:1fr; gap:34px; padding-top:45px; } .copy { text-align:center; } .desc { margin:auto; } .avatar { width:min(88vw,360px); } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">KRYPTON</div>
+      <div class="tag">SKIN CONCEPT • FAN MADE</div>
+    </header>
+    <main>
+      <div class="copy">
+        <div class="eyebrow">ORIGINAL CHARACTER CONCEPT</div>
+        <h1>KRY<span>PTON</span></h1>
+        <p class="desc">Mroczny, minimalistyczny projekt skina z neonowo-fioletowymi oczami X. Czerń, fiolet i zero zbędnych dodatków.</p>
+        <a class="pill" href="#about">POZNAJ PROJEKT</a>
+      </div>
+      <div class="avatar" role="img" aria-label="Czarne tło z dwiema neonowo-fioletowymi literami X">
+        <div class="eyes"><div class="x"></div><div class="x"></div></div>
+      </div>
+    </main>
+    <section id="about">
+      <h2>KRYPTON SKIN CONCEPT</h2>
+      <p class="note">Fanowski projekt koncepcyjny stworzony przez KRYPTON. To nie jest oficjalny przedmiot Fortnite i nie jest dostępny w grze.</p>
+    </section>
+    <footer>© KRYPTON • FAN-MADE CONCEPT • Fortnite is a trademark of Epic Games.</footer>
+  </div>
+</body>
+</html>
